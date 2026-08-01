@@ -4,7 +4,7 @@ Este repositório é um espaço de prática para eu aprender o fluxo de contribu
 
 ## Sobre
 
-Aqui eu vou guardando pequenos exercícios equanto aprendo Git e GitHub.
+Aqui eu vou guardando pequenos exercícios enquanto aprendo Git e GitHub.
 
 ## Status
 
